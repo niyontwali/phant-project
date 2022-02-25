@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build": "rm -rf dist && babel src --out-dir dist",
-    "start": "node dist/app.js",
-    "dev": "nodemon --exec ./node_modules/.bin/babel-node src/app.js",
+    "build": "node init && rm -rf dist && babel src --out-dir dist",
+    "start": "node init && node dist/app.js",
+    "dev": "node init && nodemon --exec ./node_modules/.bin/babel-node src/app.js",
     "test": "echo \"Error: no test specified\" && exit 1",
     "lint": "eslint . --ext .js",
     "lint:fix": "eslint --fix . --ext .js",
